@@ -27,8 +27,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
   # works by its name without "-line.svg". Delete a line to hide that icon.
   [params.social]
     github = "https://github.com/Ray0716"
-    linkedin = "https://www.linkedin.com/r-tang"
-    instagram = "https://www.instagram.com/ruirui0716__"
+    linkedin = "https://www.linkedin.com/in/r-tang/"
     mail = "mailto:raytang11792@gmail.com"
 
 # Left navbar, in this order

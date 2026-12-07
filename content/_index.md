@@ -4,7 +4,7 @@ title = "Home"
 
 <div class="bento-grid">
 
-<a href="/Research/" class="bento-item">
+<a href="/research/" class="bento-item">
     <img src="/img/projects/linkagegif.gif" alt="Research">
     <span>Research</span>
   </a>
