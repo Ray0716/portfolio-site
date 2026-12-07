@@ -10,7 +10,9 @@ I’m studying piano as a Music Minor at UIUC. Currently, I am also peforming in
 
 ## Experience
 
-Please see my [Music Resume↗](/static/img/Ray%20Tang%20Music%20Resume%20Fall%202026.pdf) for details.
+Please see my [Music Resume↗](https://docs.google.com/document/d/1xVnedv02n7x2t4oMMuPeUdpt6Gph_6NbP-rZCfpvlbc/edit?usp=sharing) for details.
+
+
 
 ## Teaching
 
