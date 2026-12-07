@@ -1,6 +1,6 @@
 +++
 title = "ArtLighting"
-description = "Fabrication and and assembly of a Twisted Coil Polymer Actuator (TCPA) muscle setup"
+description = "Mass fabrication and and assembly of a Twisted Coil Polymer Actuator (TCPA) muscle setup"
 weight = 3
 +++
 

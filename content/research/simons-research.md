@@ -1,6 +1,6 @@
 +++
 title = "Kinematic Synthesis of Planar Leg Mechanisms"
-description = "Research at Stony Brook University that led to a published paper."
+description = "Project at Stony Brook University from the Simons Summer Research Program. First-author MDPI Paper. "
 weight = 2
 +++
 <a href="/research/" style="float: right; font-size: 0.875rem; margin:0;">← Back to Research</a>

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,minimum-scale=1" />
+    <title>
+      VEX V5RC Competition Robot: Push Back | Ray Tang • 
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Serif:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    
+    <link rel="icon" href="/img/favicon.png" type="image/png" />
+       
+    <link rel="stylesheet" href="/css/main.css" />
+
+    
+  </head>
+  <body>
+    <div class="layout">
+      <header class="layout-nav"><h1 class="site-title">
+	<a href="/" title="Ray Tang • " class="icon"><span>Ray Tang •  <img src="/img/chineseName.png" alt="" style="display: inline-block; height: 0.95em; width: auto; vertical-align: middle"></span></a>
+</h1>
+<nav aria-label="Main">
+	<ul class="nav">
+		
+		
+		<li>
+			<a href="/about/" title="About page"
+				>About</a>
+		</li>
+		
+		<li>
+			<a href="/research/" title="Research page"
+				>Research</a>
+		</li>
+		
+		<li>
+			<a href="/projects/" title="Projects page"
+				class="active" aria-current="page">Projects</a>
+		</li>
+		
+		<li>
+			<a href="/piano/" title="Piano page"
+				>Piano</a>
+		</li>
+		
+		<li>
+			<a href="/creative/" title="Creative page"
+				>Creative</a>
+		</li>
+		
+		<li>
+			<a href="/contact/" title="Contact page"
+				>Contact</a>
+		</li>
+		
+	</ul>
+</nav>
+</header>
+      <main class="layout-main">
+<article>
+	<h1 class="page-title">VEX V5RC Competition Robot: Push Back</h1>
+	
+	<div class="c-rich-text"><p><a href="/projects/" style="float: right; font-size: 0.875rem; margin:0;">← Back to Projects</a></p>
+<p><img src="/img/thumbnails/vex-pushback-hero.png" alt="Full Robot CAD Render vs. Physical Build"></p>
+<p><small>VEX V5 Robotics Competition (2025–2026 Season)<br>Team Captain / Lead Mechanical &amp; CAD Designer<br>2025 - 2026</small></p>
+<p>Designed, modeled in Fusion 360, and fabricated a competition robot for the 2025–2026 VEX V5RC <em>Push Back</em> season. Featuring a 6-motor drivetrain, a reversible 5-roller multi-level scoring system, a pneumatic goal auto-aligner, and a novel preload-assisted double-park mechanism, the robot qualified for the State Championship—marking only the second qualification in school history.</p>
+<h2 id="problem--constraints">Problem &amp; Constraints</h2>
+<p>• <strong>Game Objectives:</strong> Rapidly intake, store, and score game blocks across three vertical goal tiers (low, medium, and high) while executing a multi-robot elevated park at the end of the match.</p>
+<p>• <strong>Competition Envelope &amp; Power Limits:</strong> Strictly constrained to an 18&quot; × 18&quot; × 18&quot; starting footprint, an 88W total motor power cap (allocated as 66W to the drivetrain and 22W to scoring subsystems), and VEX legal pneumatic pressure limits.</p>
+<p>• <strong>Structural Durability:</strong> Required a rigid chassis capable of surviving high-speed, full-contact collisions with opposing robots and field perimeter walls without losing drivetrain alignment.</p>
+<h2 id="key-subsystems--engineering-trade-offs">Key Subsystems &amp; Engineering Trade-offs</h2>
+<h3 id="1-braced-6-motor-drivetrain-66w">1. Braced 6-Motor Drivetrain (66W)</h3>
+<p><img src="/img/projects/vex-pushback/drivetrain-cad.png" alt="Drivetrain CAD Assembly &amp; Bracing"></p>
+<p>• <strong>Architecture:</strong> Built a 6-motor (66W) drive base utilizing 600 RPM cartridges stepped down via a <strong>36:48 external gear reduction</strong> to <strong>450 RPM</strong> on 3.25&quot; omni-wheels, achieving a theoretical free speed of <strong>6.38 ft/s</strong> while maintaining high pushing torque.</p>
+<p>• <strong>Structural Bracing:</strong> Engineered primary and secondary cross-bracing using aluminum C-channels to resist torsional twisting and shear loads during lateral impacts and wall collisions.</p>
+<h3 id="2-dynamic-5-roller-multi-level-scoring--basket-system-22w">2. Dynamic 5-Roller Multi-Level Scoring &amp; Basket System (22W)</h3>
+<p><img src="/img/projects/vex-pushback/roller-scoring.png" alt="5-Roller Scoring Path &amp; Hood Geometry"></p>
+<p>• <strong>Mechanism:</strong> Developed an early-season reversible <strong>5-roller rubber-band conveyor</strong> paired with an internal storage basket and top-goal hood. By selectively reversing specific roller stages, the system routes blocks to intake, store, or score across all three goal heights from a single mechanism.</p>
+<p>• <strong>Iteration &amp; Tuning:</strong> Iterated roller center-to-center spacing and rubber-band tension extensively in Fusion 360 and physical testing to maintain continuous normal force and friction against blocks, preventing slippage or jamming during high-speed transitions.</p>
+<h3 id="3-pneumatic-goal-auto-aligner">3. Pneumatic Goal Auto-Aligner</h3>
+<p><img src="/img/projects/vex-pushback/auto-aligner.png" alt="Pneumatic Polycarbonate Auto-Aligner"></p>
+<p>• <strong>Design:</strong> Fabricated a triangular polycarbonate sandwich guide actuated by a pneumatic cylinder that deploys automatically during high-goal scoring cycles.</p>
+<p>• <strong>Function:</strong> Indexes directly against the metal support structure beneath the plastic goal chute, mechanically correcting driver approach angle errors for repeatable high-goal alignment.</p>
+<h3 id="4-preload-assisted-double-park-mechanism">4. Preload-Assisted Double-Park Mechanism</h3>
+<p><img src="/img/projects/vex-pushback/double-park.gif" alt="Double-Park Pneumatic Deployment Sequence"></p>
+<p>• <strong>Challenge:</strong> Achieving a 30-point Double Park requires two robots to contact the elevated park barrier simultaneously without touching the foam field tiles.</p>
+<p>• <strong>Novel Solution:</strong> Designed an under-chassis friction clamp to retain the robot&rsquo;s single preload block throughout the match. In the endgame, the robot drives its front onto the park barrier while dual parallel pneumatic pistons eject the preload block directly beneath the rear chassis—propping the back of the robot off the foam tiles to legally satisfy the elevation requirement.</p>
+<h2 id="results--engineering-takeaways">Results &amp; Engineering Takeaways</h2>
+<p>• <strong>Performance Metrics:</strong> Delivered a <strong>6.38 ft/s</strong> drive speed with zero frame-induced drivetrain binding across full-contact tournament play, while executing consistent 3-tier scoring and 30-point double parks.</p>
+<p>• <strong>Competitive Outcome:</strong> Led CAD, fabrication, and assembly to qualify for the State Championship for the second time in school history (building on a prior first-ever qualification).</p>
+<p>• <strong>Future Redesigns:</strong> If rebuilding with what I&rsquo;ve learned in freshman mechanical engineering at UIUC, I would run <strong>Finite Element Analysis (FEA)</strong> in Fusion 360 on the chassis under simulated side-impact loads to place C-channel bracing methodically rather than over-building by intuition, and optimize the gear ratio for higher top-end field transit speed.</p>
+<h2 id="links">Links</h2>
+<p><a href="https://drive.google.com/drive/folders/1kiHkrkF3919p9sqA5-xzbZ7nvf85xyu2?usp=sharing">Fusion 360 CAD Renders &amp; Build Gallery↗</a></p>
+</div>
+
+	
+	<hr>
+	<div class="pager">
+		<a href="/projects/uninav/">&larr; Uninav</a>
+		<a href="/projects/aircontrol/">AirControl: Vision-Based Gesture Control &rarr;</a>
+	</div>
+	
+</article>
+</main>
+    </div>
+  </body>
+</html>

@@ -1,7 +1,7 @@
 +++
 title = "AirControl: Vision-Based Gesture Control"
 description = "An open-source computer vision project for touchless computer interaction using real-time hand tracking and gesture recognition."
-weight = 6
+weight = 1
 +++
 
 <a href="/projects/" style="float: right; font-size: 0.875rem; margin:0;">← Back to Projects</a>
