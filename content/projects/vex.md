@@ -6,11 +6,16 @@ weight = 2
 
 <a href="/projects/" style="float: right; font-size: 0.875rem; margin:0;">← Back to Projects</a>
 
-![Full Robot CAD Render vs. Physical Build](/img/thumbnails/vex-pushback-hero.png)
+<div style="display: grid; grid-template-columns: 1.15fr 1fr; gap: 1rem; align-items: center; width: 100%;">
+    <img src="/img/thumbnails/robot.gif" alt="Full Robot CAD Render vs. Physical Build" style="display: block; width: 100%; height: auto; max-height: 360px; object-fit: contain; margin: auto;">
+    <video controls autoplay loop muted playsinline preload="metadata" style="display: block; width: 100%; height: auto; max-height: 360px; aspect-ratio: 16 / 9; object-fit: contain; margin: auto;">
+        <source src="/img/projects/vex/auton.mp4">
+    </video>
+</div>
 
 <small>VEX V5 Robotics Competition (2025–2026 Season)<br>Team Captain / Lead Mechanical & CAD Designer<br>2025 - 2026</small>
 
-Designed, modeled in Fusion 360, and fabricated a competition robot for the 2025–2026 VEX V5RC *Push Back* season. Featuring a 6-motor drivetrain, a reversible 5-roller multi-level scoring system, a pneumatic goal auto-aligner, and a novel preload-assisted double-park mechanism, the robot qualified for the State Championship—marking only the second qualification in school history.
+Designed, modeled in Fusion 360, and fabricated a competition robot for the 2025–2026 VEX V5RC _Push Back_ season. Featuring a 6-motor drivetrain, a reversible 5-roller multi-level scoring system, a pneumatic goal auto-aligner, and a novel preload-assisted double-park mechanism, the robot qualified for the State Championship—marking only the second qualification in school history.
 
 ## Problem & Constraints
 
@@ -24,7 +29,12 @@ Designed, modeled in Fusion 360, and fabricated a competition robot for the 2025
 
 ### 1. Braced 6-Motor Drivetrain (66W)
 
-![Drivetrain CAD Assembly & Bracing](/img/projects/vex-pushback/drivetrain-cad.png)
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; align-items: center;">
+    <img src="/img/projects/vex/dt1.png" alt="Drivetrain CAD assembly 1" style="display: block; width: 100%; height: 260px; object-fit: contain; margin: auto;">
+    <img src="/img/projects/vex/dt2.png" alt="Drivetrain CAD assembly 2" style="display: block; width: 100%; height: 260px; object-fit: contain; margin: auto;">
+    <img src="/img/projects/vex/dt3.png" alt="Drivetrain CAD assembly 3" style="display: block; width: 100%; height: 260px; object-fit: contain; margin: auto;">
+    <img src="/img/projects/vex/dt4.png" alt="Drivetrain CAD assembly 4" style="display: block; width: 100%; height: 260px; object-fit: contain; margin: auto;">
+</div>
 
 • **Architecture:** Built a 6-motor (66W) drive base utilizing 600 RPM cartridges stepped down via a **36:48 external gear reduction** to **450 RPM** on 3.25" omni-wheels, achieving a theoretical free speed of **6.38 ft/s** while maintaining high pushing torque.
 
@@ -32,7 +42,10 @@ Designed, modeled in Fusion 360, and fabricated a competition robot for the 2025
 
 ### 2. Dynamic 5-Roller Multi-Level Scoring & Basket System (22W)
 
-![5-Roller Scoring Path & Hood Geometry](/img/projects/vex-pushback/roller-scoring.png)
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; align-items: center;">
+    <img src="/img/projects/vex/r1.png" alt="Drivetrain CAD assembly 1" style="display: block; width: 100%; height: 260px; object-fit: contain; margin: auto;">
+    <img src="/img/projects/vex/r2.png" alt="Drivetrain CAD assembly 2" style="display: block; width: 100%; height: 260px; object-fit: contain; margin: auto;">
+</div>
 
 • **Mechanism:** Developed an early-season reversible **5-roller rubber-band conveyor** paired with an internal storage basket and top-goal hood. By selectively reversing specific roller stages, the system routes blocks to intake, store, or score across all three goal heights from a single mechanism.
 
@@ -40,7 +53,10 @@ Designed, modeled in Fusion 360, and fabricated a competition robot for the 2025
 
 ### 3. Pneumatic Goal Auto-Aligner
 
-![Pneumatic Polycarbonate Auto-Aligner](/img/projects/vex-pushback/auto-aligner.png)
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; align-items: center;">
+    <img src="/img/projects/vex/a1.png" alt="Pneumatic Goal Auto-Aligner CAD 1" style="display: block; width: 100%; height: 260px; object-fit: contain; margin: auto;">
+    <img src="/img/projects/vex/a2.png" alt="Pneumatic Goal Auto-Aligner CAD 2" style="display: block; width: 100%; height: 260px; object-fit: contain; margin: auto;">
+</div>
 
 • **Design:** Fabricated a triangular polycarbonate sandwich guide actuated by a pneumatic cylinder that deploys automatically during high-goal scoring cycles.
 
@@ -48,7 +64,14 @@ Designed, modeled in Fusion 360, and fabricated a competition robot for the 2025
 
 ### 4. Preload-Assisted Double-Park Mechanism
 
-![Double-Park Pneumatic Deployment Sequence](/img/projects/vex-pushback/double-park.gif)
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; align-items: center;">
+    <img src="/img/projects/vex/p1.png" alt="Preload-assisted double-park mechanism photo 1" style="display: block; width: 100%; height: 260px; object-fit: contain; margin: auto;">
+    <img src="/img/projects/vex/p2.png" alt="Preload-assisted double-park mechanism photo 2" style="display: block; width: 100%; height: 260px; object-fit: contain; margin: auto;">
+    <img src="/img/projects/vex/p3.png" alt="Preload-assisted double-park mechanism photo 3" style="display: block; width: 100%; height: 260px; object-fit: contain; margin: auto;">
+    <video controls autoplay loop muted playsinline preload="metadata" style="display: block; width: 100%; height: 260px; object-fit: contain; margin: auto;">
+        <source src="/img/projects/vex/pvid.mp4">
+    </video>
+</div>
 
 • **Challenge:** Achieving a 30-point Double Park requires two robots to contact the elevated park barrier simultaneously without touching the foam field tiles.
 

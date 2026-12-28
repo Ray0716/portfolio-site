@@ -10,4 +10,4 @@ I’m Ray, an undergraduate studying mechanical engineering at the University of
 
 I’m currently working in in robotics research labs at UIUC. I enjoy using interdisciplinary combinations of technologies from diffierent fields to solve unique problems.
 
-Take a look at my [Projects↗](/projects/) or my [Resume↗](/Ray%20Tang%20Resume%20Nov%202026.pdf) to learn more.
+Take a look at my [Projects↗](/projects/) or my [Resume↗](https://docs.google.com/document/d/18MgMsj7Zuv5SvPkXCqzKkw6IkDdculbli7lc8XqumHA/edit?usp=sharing) to learn more.

@@ -278,6 +278,22 @@
 
     zoom.onfinish = function () {
       root.classList.remove("intro"); 
+      Array.from(document.querySelectorAll(
+        ".layout-nav .site-title, .layout-nav .nav li"
+      )).forEach(function (item, index) {
+        item.animate(
+          [
+            { opacity: 0, transform: "translateX(-60px)" },
+            { opacity: 1, transform: "translateX(0)" }
+          ],
+          {
+            duration: 800,
+            delay: index * 100,
+            easing: "cubic-bezier(0.2, 0.7, 0.2, 1)",
+            fill: "both"
+          }
+        );
+      });
       tileAnimations.forEach(function (animation) {
         animation.cancel();
       });
