@@ -1,7 +1,20 @@
 <!doctype html>
 <html lang="en">
+
+
+<script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><script>
+  if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    document.documentElement.classList.add("intro");
+    
+    setTimeout(function () {
+      document.documentElement.classList.remove("intro");
+    }, 5000);
+  }
+</script>
+
+
   <head>
-	<meta name="generator" content="Hugo 0.163.3"><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+	<meta name="generator" content="Hugo 0.163.3">
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,minimum-scale=1" />
     <title>
@@ -212,6 +225,68 @@
 </style>
 
 </article>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var grid = document.querySelector(".bento-grid");
+  if (!grid || !root.classList.contains("intro")) return;
+
+  
+  var images = Array.from(grid.querySelectorAll("img")).map(function (img) {
+    return img.decode().catch(function () {});
+  });
+  var limit = new Promise(function (resolve) { setTimeout(resolve, 1500); });
+
+  Promise.race([Promise.all(images), limit]).then(function () {
+    var box = grid.getBoundingClientRect();
+    var scale = Math.max(window.innerWidth / box.width,
+                         window.innerHeight / box.height);
+    var x = window.innerWidth / 2 - (box.left + box.width / 2);
+    var y = window.innerHeight / 2 - (box.top + box.height / 2);
+
+    grid.style.position = "relative";
+    grid.style.zIndex = "10";
+    grid.style.visibility = "visible";
+
+    var tileAnimations = Array.from(grid.querySelectorAll(".bento-item")).map(
+      function (item, index) {
+        return item.animate(
+          [{ opacity: 0 }, { opacity: 1 }],
+          {
+            duration: 500,
+            delay: 300 + index * 100,
+            easing: "ease-out",
+            fill: "both"
+          }
+        );
+      }
+    );
+
+    var zoom = grid.animate(
+      [
+        { transform: "translate(" + x + "px," + y + "px) scale(" + scale + ")" },
+        { transform: "none" }
+      ],
+      {
+        duration: 1300,  
+        delay: 1200,      
+        easing: "cubic-bezier(0.7, 0, 0.2, 1)",
+        fill: "backwards"
+      }
+    );
+
+    zoom.onfinish = function () {
+      root.classList.remove("intro"); 
+      tileAnimations.forEach(function (animation) {
+        animation.cancel();
+      });
+      grid.style.cssText = "";
+    };
+  });
+})();
+</script>
+
 </main>
     </div>
   </body>

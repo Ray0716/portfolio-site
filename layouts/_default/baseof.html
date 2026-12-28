@@ -1,5 +1,18 @@
 <!doctype html>
 <html lang="en">
+
+{{ if .IsHome }}
+<script>
+  if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    document.documentElement.classList.add("intro");
+    // Safety net: never leave the page hidden if something fails
+    setTimeout(function () {
+      document.documentElement.classList.remove("intro");
+    }, 5000);
+  }
+</script>
+{{ end }}
+
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,minimum-scale=1" />
