@@ -6,6 +6,7 @@ weight = 5
 
 <a href="/research/" style="float: right; font-size: 0.875rem; margin:0;">← Back to Research</a>
 
+
 ![Traffic Simulation](/img/thumbnails/trafficAiThumbnail.gif)
 
 <small>Frankfurt Institute for Advanced Studies (FIAS), Frankfurt, Germany<br>Student Researcher<br>Aug 2024</small>

@@ -4,7 +4,29 @@ description = "An open-source computer vision project for touchless computer int
 weight = 1
 +++
 
+<style>
+.aircontrol-demo-button {
+  float: left;
+  font-size: 0.875rem;
+  margin: 0;
+  padding: 0.5rem 0.75rem;
+  background: rgba(0, 0, 0, 0);
+  color: black;
+  border: 1px solid black;
+  border-radius: 0.0rem;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.aircontrol-demo-button:hover {
+  background: black;
+  color: white;
+}
+</style>
+
+<a href="https://aircontrol-demo.pages.dev" class="aircontrol-demo-button">Live Demo (browser-based)</a>
+
 <a href="/projects/" style="float: right; font-size: 0.875rem; margin:0;">← Back to Projects</a>
+<br/>
 
 ![AirControl Demo](/img/thumbnails/aircontrol.gif)
 
@@ -21,5 +43,4 @@ weight = 1
 ## Links
 
 [GitHub Repository↗](https://github.com/Ray0716/airControl)
-[Live Demo (coming soon)↗](https://example.com)
-
+[Live Demo ↗](https://aircontrol-demo.pages.dev/)

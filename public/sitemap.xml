@@ -2,32 +2,32 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/projects/aircontrol/</loc>
+    <loc>http://localhost:51050/projects/aircontrol/</loc>
   </url><url>
-    <loc>http://localhost:1313/research/simons-research/</loc>
+    <loc>http://localhost:51050/research/simons-research/</loc>
   </url><url>
-    <loc>http://localhost:1313/projects/vex/</loc>
+    <loc>http://localhost:51050/projects/vex/</loc>
   </url><url>
-    <loc>http://localhost:1313/research/artlighting/</loc>
+    <loc>http://localhost:51050/research/artlighting/</loc>
   </url><url>
-    <loc>http://localhost:1313/projects/dasi/</loc>
+    <loc>http://localhost:51050/projects/dasi/</loc>
   </url><url>
-    <loc>http://localhost:1313/research/traffic/</loc>
+    <loc>http://localhost:51050/research/traffic/</loc>
   </url><url>
-    <loc>http://localhost:1313/projects/uninav/</loc>
+    <loc>http://localhost:51050/projects/uninav/</loc>
   </url><url>
-    <loc>http://localhost:1313/about/</loc>
+    <loc>http://localhost:51050/about/</loc>
   </url><url>
-    <loc>http://localhost:1313/contact/</loc>
+    <loc>http://localhost:51050/contact/</loc>
   </url><url>
-    <loc>http://localhost:1313/creative/</loc>
+    <loc>http://localhost:51050/creative/</loc>
   </url><url>
-    <loc>http://localhost:1313/</loc>
+    <loc>http://localhost:51050/</loc>
   </url><url>
-    <loc>http://localhost:1313/piano/</loc>
+    <loc>http://localhost:51050/piano/</loc>
   </url><url>
-    <loc>http://localhost:1313/projects/</loc>
+    <loc>http://localhost:51050/projects/</loc>
   </url><url>
-    <loc>http://localhost:1313/research/</loc>
+    <loc>http://localhost:51050/research/</loc>
   </url>
 </urlset>

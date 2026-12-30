@@ -5,6 +5,7 @@ weight = 2
 +++
 <a href="/research/" style="float: right; font-size: 0.875rem; margin:0;">← Back to Research</a>
 
+
 ![Simons Summer Research Program](/img/thumbnails/walking.gif)
 
 <small>Stony Brook University, Design Intelligence Lab, Stony Brook, NY<br>Researcher / Simons Research Fellow<br>May 2025 - Feb 2026 </small>

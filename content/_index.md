@@ -23,7 +23,7 @@ title = "Home"
     <span></span>
   </a>
 
-  <a href="/about/" class="bento-item">
+  <a href="/projects/aircontrol" class="bento-item">
     <img src="/img/thumbnails/aircontrol.gif" alt="About">
     <span></span>
   </a>
