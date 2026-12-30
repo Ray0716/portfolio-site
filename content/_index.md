@@ -14,7 +14,7 @@ title = "Home"
   </a>
 
   <a href="/about/" class="bento-item">
-    <img src="/img/photography/IMG_9832.jpg" alt="Blog">
+    <img src="/img/projects/artlighting/AL.gif" alt="Blog">
     <span>About</span>
   </a>
 
@@ -85,6 +85,12 @@ title = "Home"
 
 .bento-item:nth-child(3) {
   grid-column: span 1;
+}
+
+.bento-item:nth-child(3) img {
+  object-fit: cover;
+  height: 115%;
+  width:auto;
 }
 
 .bento-item:nth-child(4) {
